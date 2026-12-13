@@ -1,0 +1,9 @@
+name: Stale
+on:
+  schedule:
+    - cron: "0 0 * * *"
+jobs:
+  stale:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Marking stale issues..."
